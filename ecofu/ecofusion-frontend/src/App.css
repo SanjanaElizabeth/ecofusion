@@ -1,0 +1,431 @@
+/* Nature-Themed App.css */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background: Soft forest-to-sky gradient */
+@keyframes ecoFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  background: linear-gradient(120deg, #90c199, #aad3cd, #fef9c3);
+  background-size: 300% 300%;
+  animation: ecoFlow 12s ease infinite;
+}
+
+
+
+
+/* Loading Screen */
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #a7f3d0 0%, #bfdbfe 100%);
+}
+
+.loading-content {
+  text-align: center;
+  color: #047857;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 16px;
+  color: #10b981;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* App Wrapper */
+.app {
+  min-height: 100vh;
+  background: url("https://www.freepik.com/free-photo/closeup-yellow-leaves-branch-with-blue-blurred-background_7814621.htm#fromView=search&page=1&position=5&uuid=1098a945-950c-4a81-a0dc-ba9aa6c83669&query=nature+abstract") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #53745e, #255f4c, #0d5840);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  border-bottom: 2px solid #065f46;
+}
+
+.header-content {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-icon {
+  width: 36px;
+  height: 36px;
+  color: #fef9c3;
+}
+
+.header-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: white;
+}
+
+.header-subtitle {
+  font-size: 14px;
+  color: #ecfccb;
+}
+
+/* Main Content */
+.main-content {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+/* Upload Section */
+.upload-section {
+  text-align: center;
+}
+
+.upload-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.15);
+  padding: 32px;
+  margin-bottom: 32px;
+  border: 2px solid #bbf7d0;
+}
+
+.upload-icon {
+  width: 72px;
+  height: 72px;
+  color: #10b981;
+  margin: 0 auto 20px;
+}
+
+.upload-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #065f46;
+}
+
+.upload-description {
+  color: #374151;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.upload-button {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.upload-button:hover {
+  background: linear-gradient(90deg, #16a34a, #15803d);
+  transform: scale(1.05);
+}
+
+.upload-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.button-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.file-input {
+  display: none;
+}
+
+/* Features */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, #ecfccb, #bbf7d0);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 12px;
+}
+
+.feature-icon.green {
+  color: #22c55e;
+}
+
+.feature-icon.blue {
+  color: #0ea5e9;
+}
+
+.feature-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #065f46;
+}
+
+.feature-description {
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Results Section */
+.results-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.results-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(34, 197, 94, 0.12);
+  padding: 24px;
+  border: 2px solid #bbf7d0;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.result-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #065f46;
+}
+
+.reset-button {
+  color: #0f766e;
+  background: #ccfbf1;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.reset-button:hover {
+  background: #99f6e4;
+}
+
+/* Image Preview */
+.result-preview {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.preview-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid #bbf7d0;
+}
+
+.prediction-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #16a34a;
+  margin-bottom: 6px;
+}
+
+.confidence-text {
+  font-size: 14px;
+  color: #0f766e;
+}
+
+/* Mode Selector */
+.mode-selector {
+  display: flex;
+  background: #f0fdf4;
+  padding: 4px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.mode-button {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #374151;
+  transition: all 0.2s;
+}
+
+.mode-button:hover {
+  background: #bbf7d0;
+}
+
+.mode-button.active.green {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.mode-button.active.blue {
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  color: white;
+}
+
+/* Info Cards */
+.info-card {
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.info-card.green {
+  background: #ecfccb;
+  border-left: 5px solid #16a34a;
+}
+
+.info-card.red {
+  background: #fee2e2;
+  border-left: 5px solid #dc2626;
+}
+
+.info-card.blue {
+  background: #dbeafe;
+  border-left: 5px solid #2563eb;
+}
+
+.info-card.purple {
+  background: #f3e8ff;
+  border-left: 5px solid #9333ea;
+}
+
+.info-card.orange {
+  background: #ffedd5;
+  border-left: 5px solid #ea580c;
+}
+
+.info-card.gray {
+  background: #f9fafb;
+  border-left: 5px solid #374151;
+}
+
+.info-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.info-text {
+  line-height: 1.6;
+}
+
+/* Craft Idea */
+.craft-idea {
+  font-size: 18px;
+  font-weight: 600;
+  color: #7c3aed;
+}
+
+/* AR Viewer */
+.ar-viewer {
+  width: 100%;
+  height: 260px;
+  background: #e0f2fe;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Steps */
+.steps-list {
+  list-style: decimal;
+  list-style-position: inside;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step-item {
+  color: #1d4ed8;
+  line-height: 1.5;
+}
+
+/* Tools */
+.tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tool-tag {
+  background: #fef3c7;
+  color: #ca8a04;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 16px;
+  }
+  .upload-card {
+    padding: 24px 16px;
+  }
+  .result-preview {
+    flex-direction: column;
+    text-align: center;
+  }
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
